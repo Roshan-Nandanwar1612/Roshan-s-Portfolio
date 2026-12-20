@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Roshan Nandanwar | AI &amp; ML Developer Portfolio</title>
+  <meta name="description" content="Portfolio of Roshan Nandanwar, a BCA student and aspiring AI &amp; ML developer. Projects, skills, certifications and experience.">
+  <meta name="theme-color" content="#050816">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%2338bdf8'/%3E%3Cstop offset='.5' stop-color='%23818cf8'/%3E%3Cstop offset='1' stop-color='%23c084fc'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='%23050816'/%3E%3Ctext x='32' y='45' font-family='Arial,sans-serif' font-size='36' font-weight='700' text-anchor='middle' fill='url(%23g)'%3ER%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Icon sprite (inline SVG keeps the page fast: no icon font CDN needed) -->
+  <svg class="sprite" aria-hidden="true" focusable="false">
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5zM.22 8.16h4.56V24H.22V8.16zM8.34 8.16h4.37v2.16h.06c.61-1.15 2.1-2.37 4.32-2.37 4.62 0 5.47 3.04 5.47 6.99V24h-4.56v-7.9c0-1.88-.03-4.3-2.62-4.3-2.62 0-3.02 2.05-3.02 4.16V24H8.34V8.16z"/></symbol>
+    <symbol id="i-github" viewBox="0 0 24 24"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.18-3.1-.12-.29-.51-1.46.11-3.05 0 0 .96-.31 3.15 1.18a10.9 10.9 0 0 1 5.74 0c2.18-1.49 3.14-1.18 3.14-1.18.62 1.59.23 2.76.12 3.05.73.81 1.18 1.84 1.18 3.1 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14 0 1.55-.01 2.8-.01 3.18 0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.06.41 2.23.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.16-1.06.36-2.23.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.23-.41-.56-.22-.96-.48-1.38-.9-.42-.42-.68-.82-.9-1.38-.16-.42-.36-1.06-.41-2.23C2.17 15.58 2.16 15.2 2.16 12s.01-3.58.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.06-.36 2.23-.41C8.42 2.17 8.8 2.16 12 2.16M12 0C8.74 0 8.33.01 7.05.07 5.78.13 4.9.33 4.14.63c-.79.31-1.46.72-2.13 1.38C1.35 2.68.94 3.35.63 4.14.33 4.9.13 5.78.07 7.05.01 8.33 0 8.74 0 12s.01 3.67.07 4.95c.06 1.27.26 2.15.56 2.91.31.79.72 1.46 1.38 2.13.67.67 1.34 1.07 2.13 1.38.76.3 1.64.5 2.91.56 1.28.06 1.69.07 4.95.07s3.67-.01 4.95-.07c1.27-.06 2.15-.26 2.91-.56.79-.31 1.46-.72 2.13-1.38.67-.67 1.07-1.34 1.38-2.13.3-.76.5-1.64.56-2.91.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95c-.06-1.27-.26-2.15-.56-2.91-.31-.79-.72-1.46-1.38-2.13C21.32 1.35 20.65.94 19.86.63 19.1.33 18.22.13 16.95.07 15.67.01 15.26 0 12 0zm0 5.84A6.16 6.16 0 1 0 18.16 12 6.16 6.16 0 0 0 12 5.84zm0 10.16A4 4 0 1 1 16 12a4 4 0 0 1-4 4zm7.85-10.4a1.44 1.44 0 1 1-1.44-1.44 1.44 1.44 0 0 1 1.44 1.44z"/></symbol>
+    <symbol id="i-award" viewBox="0 0 24 24"><path d="M12 2a7 7 0 1 0 0 14 7 7 0 0 0 0-14zm0 2.2a4.8 4.8 0 1 1 0 9.6 4.8 4.8 0 0 1 0-9.6zM8.6 15.2 7 22l5-2.4L17 22l-1.6-6.8a9 9 0 0 1-6.8 0z"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  </svg>
+
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- ===== Navbar ===== -->
+  <header class="site-header" id="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a href="#home" class="logo">Roshan<span class="logo-dot">.</span></a>
+
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-menu" id="nav-menu">
+        <li><a class="nav-link" href="#about">About</a></li>
+        <li><a class="nav-link" href="#education">Education</a></li>
+        <li><a class="nav-link" href="#experience">Experience</a></li>
+        <li><a class="nav-link" href="#skills">Skills</a></li>
+        <li><a class="nav-link" href="#projects">Projects</a></li>
+        <li><a class="nav-link" href="#certifications">Certifications</a></li>
+        <li><a class="nav-link" href="#contact">Contact</a></li>
+        <li><a class="nav-cta" href="resume.pdf" download>Resume</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ===== Hero ===== -->
+    <section id="home" class="hero container">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="pulse-dot" aria-hidden="true"></span> BCA Student · Aspiring AI &amp; ML Developer</p>
+        <h1>Hi, I'm <span class="grad">Roshan Nandanwar</span></h1>
+        <p class="hero-role"><span id="role-text">Aspiring AI &amp; ML Developer</span><span class="caret" aria-hidden="true"></span></p>
+        <p class="hero-lead">
+          I turn ideas into working software and explore how data and machine learning can solve real problems. I am building strong fundamentals through hands-on projects and an internship in data annotation.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">View Projects <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a href="resume.pdf" download class="btn btn-ghost">Download Resume</a>
+        </div>
+        <div class="socials" aria-label="Social links">
+          <a href="https://www.linkedin.com/in/roshan-nandanwar-441842328/" target="_blank" rel="noopener" aria-label="LinkedIn profile"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg></a>
+          <a href="#" aria-label="GitHub profile"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg></a>
+          <a href="#" aria-label="Instagram profile"><svg class="icon" aria-hidden="true"><use href="#i-instagram"/></svg></a>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="orb-glow" aria-hidden="true"></div>
+        <canvas id="hero-canvas" aria-hidden="true"></canvas>
+        <!-- Shown only when WebGL or Three.js is not available -->
+        <div class="visual-fallback" aria-hidden="true">
+          <div class="cube"><span>R</span><span>N</span><span>AI</span><span>ML</span><span>BCA</span><span>JS</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== About ===== -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <span class="section-tag">01 — About</span>
+          <h2>About Me</h2>
+        </div>
+
+        <div class="about-card card" data-reveal>
+          <p>
+            I am an aspiring <span class="highlight">AI &amp; ML developer.</span> I am a passionate Bachelor of Computer Applications (BCA) student with a strong interest in Artificial Intelligence and Machine Learning, focused on building practical skills through hands-on projects and continuous learning. I enjoy transforming ideas into working solutions, whether it's developing console-based applications, designing structured problem-solving workflows, or experimenting with data-driven approaches. My current journey revolves around strengthening my programming fundamentals, exploring Python libraries, and gradually moving toward advanced domains like computer vision and intelligent systems. I believe in learning by doing, and each project I build reflects my commitment to improving technical depth, clean coding practices, and logical thinking. 🚀
+          </p>
+          <p>
+            Alongside technical growth, I am actively working on improving communication, presentation, and professional skills to prepare myself for real-world opportunities and internships. I am particularly interested in creating useful tools, contributing to meaningful projects, and continuously adapting to emerging technologies. My goal is to build a strong foundation in AI/ML while maintaining a balanced skill set that includes development, problem-solving, and collaboration. This portfolio showcases my learning journey, projects, certifications, and the progress I am making toward becoming a skilled and industry-ready technology professional. 💡
+          </p>
+          <ul class="focus-list">
+            <li>AI &amp; Machine Learning</li>
+            <li>Python</li>
+            <li>Problem Solving</li>
+            <li>Continuous Learning</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Education ===== -->
+    <section id="education" class="section">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <span class="section-tag">02 — Education</span>
+          <h2>Education</h2>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item" data-reveal>
+            <span class="timeline-date">2025 – Present</span>
+            <h3>Bachelor of Computer Applications (BCA)</h3>
+            <p class="timeline-org">Pillai University</p>
+          </article>
+
+          <article class="timeline-item" data-reveal>
+            <span class="timeline-date">2023 – 2024</span>
+            <h3>12th Grade (Computer Science)</h3>
+            <p class="timeline-org">Oriental Education Society</p>
+          </article>
+
+          <article class="timeline-item" data-reveal>
+            <span class="timeline-date">2022 – 2023</span>
+            <h3>11th Grade (Computer Science)</h3>
+            <p class="timeline-org">Oriental Education Society</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Experience ===== -->
+    <section id="experience" class="section">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <span class="section-tag">03 — Experience</span>
+          <h2>Experience</h2>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item" data-reveal>
+            <span class="timeline-date">December 2025 – July 2026</span>
+            <h3>Data Annotator</h3>
+            <p class="timeline-org">PerPlant</p>
+            <p>
+              Worked as a Data Annotator, responsible for accurately labeling and annotating datasets according to defined guidelines. Maintained consistency and quality throughout the annotation process while carefully reviewing data to minimize errors. Gained practical experience in data preparation, quality control, and handling structured datasets, developing a strong understanding of how high-quality labeled data supports machine learning and AI systems.
+            </p>
+            <ul class="tags">
+              <li>Data Labelling</li>
+              <li>Data Annotation</li>
+              <li>Data Quality</li>
+            </ul>
+          </article>
+
+          <article class="timeline-item" data-reveal>
+            <span class="timeline-date">December 2026 – Present</span>
+            <h3>CAIO - Cheif Artifical Intelligence Officer</h3>
+            <p class="timeline-org">V.I.O.N.A</p>
+            <p>
+              Worked as a Data Annotator, responsible for accurately labeling and annotating datasets according to defined guidelines. Maintained consistency and quality throughout the annotation process while carefully reviewing data to minimize errors. Gained practical experience in data preparation, quality control, and handling structured datasets, developing a strong understanding of how high-quality labeled data supports machine learning and AI systems.
+            </p>
+            <ul class="tags">
+              <li>Data Labelling</li>
+              <li>Data Annotation</li>
+              <li>Data Quality</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Skills ===== -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <span class="section-tag">04 — Skills</span>
+          <h2>Skills &amp; Tools</h2>
+          <p>The languages, tools and strengths I use to build and learn.</p>
+        </div>
+
+        <ul class="skills-grid" data-reveal-group>
+          <li class="skill" data-reveal>HTML</li>
+          <li class="skill" data-reveal>CSS</li>
+          <li class="skill" data-reveal>JavaScript</li>
+          <li class="skill" data-reveal>Python</li>
+          <li class="skill" data-reveal>Java</li>
+          <li class="skill" data-reveal>C++</li>
+          <li class="skill" data-reveal>Front-End Development</li>
+          <li class="skill" data-reveal>Data Annotation</li>
+          <li class="skill" data-reveal>GitHub</li>
+          <li class="skill" data-reveal>C#</li>
+          <li class="skill" data-reveal>Networking Fundamentals</li>
+          <li class="skill" data-reveal>Product Innovation</li>
+          <li class="skill" data-reveal>MySQL</li>
+          <li class="skill" data-reveal>SQL Plus</li>
+          <li class="skill" data-reveal>Problem Solving</li>
+          <li class="skill" data-reveal>Machine Learning</li>
+          <li class="skill" data-reveal>Entrepreneurship</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== Projects ===== -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <span class="section-tag">05 — Projects</span>
+          <h2>Projects</h2>
+          <p>A few things I have designed and built while learning.</p>
+        </div>
+
+        <div class="projects-grid" data-reveal-group>
+          <article class="project-card card tilt" data-reveal>
+            <div class="project-thumb">
+              <img src="internshipimg.png" alt="Internship Website preview" loading="lazy" data-fallback data-initials="IW">
+            </div>
+            <div class="project-body">
+              <h3>Internship Website</h3>
+              <p>Internship website built using HTML, CSS and JavaScript.</p>
+              <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+            </div>
+          </article>
+
+          <article class="project-card card tilt" data-reveal>
+            <div class="project-thumb">
+              <img src="protfolioimg.png" alt="Portfolio Website preview" loading="lazy" data-fallback data-initials="PW">
+            </div>
+            <div class="project-body">
+              <h3>Portfolio Website</h3>
+              <p>Responsive personal portfolio to present my work and skills.</p>
+              <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+            </div>
+          </article>
+
+          <article class="project-card card tilt" data-reveal>
+            <div class="project-thumb">
+              <img src="billing%20management%20system.jpg" alt="Billing Management System preview" loading="lazy" data-fallback data-initials="BM">
+            </div>
+            <div class="project-body">
+              <h3>Billing Management System</h3>
+              <p>Billing system built using Python.</p>
+              <ul class="tags"><li>Python</li></ul>
+            </div>
+          </article>
+
+          <article class="project-card card tilt" data-reveal>
+            <div class="project-thumb">
+              <img src="smart%20contact%20manager.jpg" alt="Smart Contact Manager preview" loading="lazy" data-fallback data-initials="SC">
+            </div>
+            <div class="project-body">
+              <h3>Smart Contact Manager</h3>
+              <p>Smart contact manager built using Java.</p>
+              <ul class="tags"><li>Java</li></ul>
+            </div>
+          </article>
+
+          <article class="project-card card tilt" data-reveal>
+            <div class="project-thumb">
+              <img src="#" alt="Real Estate Management System preview" loading="lazy" data-fallback data-initials="RE">
+            </div>
+            <div class="project-body">
+              <h3>Real Estate Management System</h3>
+              <p>Smart Real Estate Management System for Personalised Property Search.</p>
+              <ul class="tags"><li>Java</li></ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Certifications ===== -->
+    <section id="certifications" class="section">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <span class="section-tag">06 — Certifications</span>
+          <h2>Certifications</h2>
+          <p>Courses and workshops I have completed. Click Preview to view a certificate.</p>
+        </div>
+
+        <div class="certs-grid" data-reveal-group>
+          <article class="cert-card card tilt" data-reveal>
+            <div class="cert-icon"><svg class="icon" aria-hidden="true"><use href="#i-award"/></svg></div>
+            <h3>Essentials of AI</h3>
+            <p>Certificate of completion</p>
+            <button class="btn btn-ghost btn-sm" type="button" data-cert="certificates/Intro%20to%20AI.jpg" data-title="Essentials of AI">Preview</button>
+          </article>
+
+          <article class="cert-card card tilt" data-reveal>
+            <div class="cert-icon"><svg class="icon" aria-hidden="true"><use href="#i-award"/></svg></div>
+            <h3>Python using AI Workshop</h3>
+            <p>Workshop certificate</p>
+            <button class="btn btn-ghost btn-sm" type="button" data-cert="certificates/Certificate.pdf" data-title="Python using AI Workshop">Preview</button>
+          </article>
+
+          <article class="cert-card card tilt" data-reveal>
+            <div class="cert-icon"><svg class="icon" aria-hidden="true"><use href="#i-award"/></svg></div>
+            <h3>Gen AI</h3>
+            <p>Certificate of completion</p>
+            <button class="btn btn-ghost btn-sm" type="button" data-cert="certificates/Gen%20AI101%20Certificate.pdf" data-title="Gen AI">Preview</button>
+          </article>
+
+          <article class="cert-card card tilt" data-reveal>
+            <div class="cert-icon"><svg class="icon" aria-hidden="true"><use href="#i-award"/></svg></div>
+            <h3>Gen AI Tools</h3>
+            <p>Certificate of completion</p>
+            <button class="btn btn-ghost btn-sm" type="button" data-cert="certificates/Gen%20AI%20Tools%20Certificate.pdf" data-title="Gen AI Tools">Preview</button>
+          </article>
+
+          <article class="cert-card card tilt" data-reveal>
+            <div class="cert-icon"><svg class="icon" aria-hidden="true"><use href="#i-award"/></svg></div>
+            <h3>Digital Edge</h3>
+            <p>Certificate of completion</p>
+            <button class="btn btn-ghost btn-sm" type="button" data-cert="certificates/Digital%20Edge101%20Certificate.pdf" data-title="Digital Edge">Preview</button>
+          </article>
+
+          <article class="cert-card card tilt" data-reveal>
+            <div class="cert-icon"><svg class="icon" aria-hidden="true"><use href="#i-award"/></svg></div>
+            <h3>Gen AI &amp; Prompt Engineering</h3>
+            <p>Certificate of completion</p>
+            <button class="btn btn-ghost btn-sm" type="button" data-cert="certificates/Gen%20AI%20%26%20Prompt%20Engineering%20Certificate.pdf" data-title="Gen AI &amp; Prompt Engineering">Preview</button>
+          </article>
+
+          <article class="cert-card card tilt" data-reveal>
+            <div class="cert-icon"><svg class="icon" aria-hidden="true"><use href="#i-award"/></svg></div>
+            <h3>Front-End Web Development</h3>
+            <p>Certificate of completion</p>
+            <button class="btn btn-ghost btn-sm" type="button" data-cert="certificates/Web%20Development%20Certificate.jpg" data-title="Front-End Web Development">Preview</button>
+          </article>
+
+          <article class="cert-card card tilt" data-reveal>
+            <div class="cert-icon"><svg class="icon" aria-hidden="true"><use href="#i-award"/></svg></div>
+            <h3>HTML Certification</h3>
+            <p>Certificate of completion</p>
+            <button class="btn btn-ghost btn-sm" type="button" data-cert="certificates/Html%20Certificate.jpg" data-title="HTML Certification">Preview</button>
+          </article>
+
+          <article class="cert-card card tilt" data-reveal>
+            <div class="cert-icon"><svg class="icon" aria-hidden="true"><use href="#i-award"/></svg></div>
+            <h3>Python Using AI</h3>
+            <p>Certificate of completion</p>
+            <button class="btn btn-ghost btn-sm" type="button" data-cert="certificates/python%20Certification.pdf" data-title="Python Using AI">Preview</button>
+          </article>
+
+          <article class="cert-card card tilt" data-reveal>
+            <div class="cert-icon"><svg class="icon" aria-hidden="true"><use href="#i-award"/></svg></div>
+            <h3>SIH Internal Hackathon</h3>
+            <p>Certificate of Hackathon</p>
+            <button class="btn btn-ghost btn-sm" type="button" data-cert="certificates/sih%20internal round certificate.jpeg" data-title="Python Using AI">Preview</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Resume ===== -->
+    <section class="section resume-section" aria-labelledby="resume-title">
+      <div class="container">
+        <div class="resume-panel" data-reveal>
+          <div>
+            <span class="section-tag">Resume</span>
+            <h2 id="resume-title">Want to know more about me?</h2>
+            <p>Preview or download my resume for the full details.</p>
+          </div>
+          <div class="resume-actions">
+            <a href="resume.pdf" target="_blank" rel="noopener" class="btn btn-ghost">Preview Resume</a>
+            <a href="resume.pdf" download class="btn btn-primary">Download Resume</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Contact ===== -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <span class="section-tag">07 — Contact</span>
+          <h2>Contact Me</h2>
+          <p>Have an opportunity, question or project idea? Send a message.</p>
+        </div>
+
+        <form class="contact-form" id="contact-form" action="https://formspree.io/f/mqewelyd" method="POST" data-reveal>
+          <input type="hidden" name="_subject" value="New message from your portfolio">
+          <div class="field">
+            <label for="name">Your Name</label>
+            <input id="name" type="text" name="name" placeholder="Enter your name" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label for="email">Your Email</label>
+            <input id="email" type="email" name="email" placeholder="you@example.com" autocomplete="email" required>
+          </div>
+          <div class="field">
+            <label for="message">Your Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Send Message <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a href="#home" class="logo">Roshan<span class="logo-dot">.</span></a>
+      <div class="socials" aria-label="Social links">
+        <a href="https://www.linkedin.com/in/roshan-nandanwar-441842328/" target="_blank" rel="noopener" aria-label="LinkedIn profile"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg></a>
+        <a href="#" aria-label="GitHub profile"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg></a>
+        <a href="#" aria-label="Instagram profile"><svg class="icon" aria-hidden="true"><use href="#i-instagram"/></svg></a>
+      </div>
+      <p class="copyright">© <span id="year">2026</span> Roshan Nandanwar. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <button class="top-btn" id="top-btn" type="button" aria-label="Back to top">↑</button>
+
+  <!-- ===== Certificate preview modal ===== -->
+  <div class="modal" id="cert-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-hidden="true">
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-panel">
+      <div class="modal-head">
+        <h3 id="modal-title">Certificate</h3>
+        <div class="modal-actions">
+          <a class="btn btn-ghost btn-sm" id="modal-open" href="#" target="_blank" rel="noopener">Open in new tab</a>
+          <button class="modal-close" type="button" data-close aria-label="Close preview">✕</button>
+        </div>
+      </div>
+      <div class="modal-body" id="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="script.js" defer></script>
+  <script type="module" src="hero3d.js"></script>
+</body>
+</html>
